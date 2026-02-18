@@ -85,4 +85,5 @@ the app after changes means you accept the updated policy.
 
 If you have any questions about this Privacy Policy, please contact:
 
-**Email:** insolencesproject.gmail.com
+**Email:** insolencesproject@gmail.com
+
